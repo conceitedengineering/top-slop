@@ -2409,6 +2409,33 @@ window.TOP_SLOP_MEDIA = {
       }
     ]
   },
+  "jensen-huang-ai-meme-storm": {
+    "items": [
+      {
+        "type": "image",
+        "src": "01-fake-studded-jacket.jpg",
+        "alt": "Jensen Huang waving as he walks out of a building in a black leather biker jacket covered in silver studs, black T-shirt and white jeans, with an AI-GENERATED IMAGE label in the corner",
+        "caption": "The manipulated photo that circulated around November 10, 2026 as Huang's first appearance after the scandal; Nvidia said it was fake, and CNN found it was altered from a real June photo at Seoul's Gimpo airport.",
+        "credit": "Obtained by CNN",
+        "sourceUrl": "https://www.cnn.com/2026/11/10/style/jensen-huang-nvidia-leather-jacket-fake-photo-lotw"
+      },
+      {
+        "type": "image",
+        "src": "02-spy-x-family-parody.jpg",
+        "alt": "Image styled as a Spy x Family still: Huang in a suit and red tie seated beside a pink-haired child and a dark-haired woman in a black dress, under the Spy x Family logo",
+        "caption": "A Spy x Family parody image of Huang, one of the fan-made pictures Know Your Meme collected for the November 2026 controversy.",
+        "credit": "Unknown creator, via Know Your Meme",
+        "sourceUrl": "https://knowyourmeme.com/memes/events/nvidia-ceo-jensen-huang-chinese-spy-cheating-controversy"
+      },
+      {
+        "type": "embed",
+        "src": "https://www.youtube.com/embed/Sb0_7bzKPCs",
+        "title": "Jensen Huang Affair Admission: Social Media Erupts With Memes As Nvidia Launches Probe — Mint",
+        "caption": "Mint's November 2026 video report on the memes that followed Huang's admission and Nvidia's board inquiry.",
+        "sourceUrl": "https://www.youtube.com/watch?v=Sb0_7bzKPCs"
+      }
+    ]
+  },
   "smoove-off-ai-coal-mining-song": {
     "items": [
       {
