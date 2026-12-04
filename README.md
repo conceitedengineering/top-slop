@@ -1,4 +1,4 @@
-# Top Slop V1
+# Top Slop
 
 Static HTML, CSS, and native JavaScript. No backend. No framework.
 
@@ -6,11 +6,11 @@ Static HTML, CSS, and native JavaScript. No backend. No framework.
 
 - `index.html`: landing page with the title-drop animation
 - `list.html`: breakout-date timeline with multi-open details
-- `essay.html`: essay placeholder page
+- `essay.html`: the essay
 - `styles.css`: shared site styling
 - `app.js`: native rendering + media gallery logic
-- `data/events.js`: the event dataset for V1
-- `data/media.js`: optional per-entry media manifests
+- `data/events.js`: the event dataset (one object per entry; `sources` lists the reporting behind each note)
+- `data/media.js`: per-entry media manifests (local images in `media/<slug>/`, plus YouTube/Vimeo embeds)
 - `media/README.md`: how to attach images, local video, and embeds per entry
 
 ## Open It
@@ -27,7 +27,7 @@ Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
 ## Updating Content
 
-For V1, edit `data/events.js` directly.
+Edit `data/events.js` directly. Keep `entry` and `bookmarkNote` free of HTML characters; they are inserted as markup.
 
 For media:
 
